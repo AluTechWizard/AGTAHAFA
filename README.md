@@ -3,3 +3,5 @@
 
 Welcome to the AGTA HAFA!
 Nothing else for now.
+
+Are you really reading this? If no, good. If yes, stop.
